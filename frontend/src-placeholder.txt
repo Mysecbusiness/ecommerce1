@@ -1,0 +1,11 @@
+React pages:
+- Home
+- Products
+- Product Details
+- Cart
+- Login
+- Register
+- Admin Dashboard
+
+Recommended:
+Tailwind CSS + Framer Motion
